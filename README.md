@@ -48,7 +48,7 @@ Practical work on how to test what traditional QA was never designed for:
 | Repository | Description | Tech Stack |
 |---|---|---|
 | [ai-engineering-portfolio](https://github.com/raul9ai/ai-engineering-portfolio) | Hands-on projects from the Master in AI Engineering (ThePower): LangChain, LangGraph agents, observability, LoRA fine-tuning, pgvector, RAG and advanced RAG | Python, LangChain, LangGraph, Langfuse, pgvector, RAGAS |
-| 🔒 llmqa *(private — in review)* | Reusable framework for testing LLM apps: RAG chatbots and tool-using agents, offline-first, with security payloads and GO/NO-GO reports | Python, pytest, uv, LangGraph, LangSmith, Langfuse |
+| [llmqa](https://github.com/raul9ai/llmqa) | Reusable framework for testing LLM apps: RAG chatbots and tool-using agents, offline-first, with security payloads and GO/NO-GO reports | Python, pytest, uv, LangGraph, LangSmith, Langfuse |
 
 ---
 
@@ -110,8 +110,8 @@ Practical work on how to test what traditional QA was never designed for:
 | Area | Status | Link |
 |---|---|---|
 | 🤖 LLM & RAG Testing | 🔴 Active | [ai-engineering-portfolio](https://github.com/raul9ai/ai-engineering-portfolio) |
-| 🕵️ Agent Testing (LangGraph) | 🔴 Active | 🔒 llmqa |
-| 🛡️ LLM Security & Red Teaming | 🔴 Active | 🔒 llmqa |
+| 🕵️ Agent Testing (LangGraph) | 🔴 Active | [llmqa](https://github.com/raul9ai/llmqa) |
+| 🛡️ LLM Security & Red Teaming | 🔴 Active | [llmqa](https://github.com/raul9ai/llmqa) |
 | 📱 Playwright Automation | ✅ Expert | [LinkedIn](https://www.linkedin.com/in/raulgonzalezcasado) |
 
 ---
