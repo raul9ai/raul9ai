@@ -167,6 +167,7 @@ Practical work on how to test what traditional QA was never designed for:
 
 | Repository | Description | Tech Stack |
 |---|---|---|
+| [people-hub](https://github.com/raul9ai/people-hub) | HR people management web application | Next.js, TypeScript, Supabase, Vitest |
 | [web3-qa-learning-sandbox](https://github.com/raul9ai/web3-qa-learning-sandbox) | Web3 & DeFi QA learning hub: smart contract testing, dApp automation and blockchain QA | Next.js, TypeScript, Hardhat, Playwright |
 
 ---
